@@ -795,6 +795,12 @@
   .footer{background:rgba(27,32,38,0.92);}
   .logoblock{background:rgba(36,44,52,0.86);}
 }
+/* Wide screens: dark side bars frame the content instead of leaving empty space */
+@media (min-width:1500px){
+  body::before,body::after{content:""; position:fixed; top:0; bottom:0; width:calc((100vw - 1400px)/2); background:#0b0d10; z-index:90; pointer-events:none;}
+  body::before{left:0; border-right:1px solid rgba(255,248,237,0.55);}
+  body::after{right:0; border-left:1px solid rgba(255,248,237,0.55);}
+}
 </style>
     </div>
   </div>
