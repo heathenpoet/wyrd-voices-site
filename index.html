@@ -785,6 +785,16 @@
   }
 .sm-br{display:none;}
 @media (max-width:700px){ .sm-br{display:inline;} }
+/* Phones ignore background-attachment:fixed, so fake it: one fixed sky layer behind the page, sections become tinted see-through panels */
+@media (max-width:900px){
+  body::before{content:""; position:fixed; top:0; left:0; right:0; bottom:0; z-index:-1; background:#2b333c url('assets/img/hero-birds.jpg') center/cover no-repeat; pointer-events:none;}
+  .photos{background:rgba(43,51,60,0.80);}
+  .ethos{background:rgba(82,96,104,0.94);}
+  .band-try{background:rgba(82,96,104,0.95);}
+  .about{background:rgba(51,60,70,0.88);}
+  .footer{background:rgba(27,32,38,0.92);}
+  .logoblock{background:rgba(36,44,52,0.86);}
+}
 </style>
     </div>
   </div>
