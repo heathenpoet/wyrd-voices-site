@@ -750,7 +750,10 @@
   @media (min-width:1100px){ .hero-logo{width:min(40vw, 600px);} }
 
   /* Divider between logo block and intro: a cream bar */
-  .hero-band{border-top:2px solid var(--cream); border-bottom:2px solid var(--cream);}
+  .hero-band{border-top:2px solid var(--cream);}
+  /* Sticky title block: the hero pins under the nav and the rest of the page slides over it */
+  header.hero{position:sticky; top:var(--stickyh, 104px); z-index:1;}
+  main, footer{position:relative; z-index:2;}
 </style>
     </div>
   </div>
@@ -761,6 +764,7 @@
   <p>&copy; <span id="year"></span> Wyrd Voices</p>
 </div>
 
+<script>/* Pin the hero just below the sticky nav + banner */(function(){var t=document.querySelector('.stickytop'),h=document.querySelector('header.hero');function f(){if(t&&h){h.style.setProperty('--stickyh',t.offsetHeight+'px');}}f();window.addEventListener('resize',f);window.addEventListener('load',f);})();</script>
 <script>/* Hide the concert banner after 19 Dec 2026 */(function(){var b=document.getElementById('announce');if(b&&new Date()>=new Date(2026,11,20)){b.style.display='none';}})();</script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
