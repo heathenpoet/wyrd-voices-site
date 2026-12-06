@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wyrd Voices — Northampton's wyrdest new choir</title>
-<meta name="description" content="Wyrd Voices is a new kind of community choir in Northampton offering something a little alternative. No auditions. Queer-welcoming. All genders and voice types welcome.">
+<title>Wyrd Voices – Northampton's alternative community choir | Spring 2027 sign-up open</title>
+<meta name="description" content="Northampton's alternative community choir. No auditions, no need to read music, queer-welcoming. Hear us live on 19 December and join for Spring 2027.">
 <link rel="canonical" href="https://wyrdvoices.co.uk/">
 
 <!-- Social sharing (Facebook/LinkedIn/WhatsApp etc via Open Graph, X/Twitter via its own card tags) -->
-<meta property="og:title" content="Wyrd Voices — Sing Strange.">
-<meta property="og:description" content="A new kind of community choir in Northampton offering something a little alternative.">
+<meta property="og:title" content="Wyrd Voices – Sing Strange.">
+<meta property="og:description" content="Northampton&rsquo;s alternative community choir">
 <meta property="og:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
 <meta property="og:url" content="https://wyrdvoices.co.uk/">
 <meta property="og:site_name" content="Wyrd Voices">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wyrd Voices — Sing Strange.">
-<meta name="twitter:description" content="A new kind of community choir in Northampton offering something a little alternative.">
+<meta name="twitter:title" content="Wyrd Voices – Sing Strange.">
+<meta name="twitter:description" content="Northampton&rsquo;s alternative community choir">
 <meta name="twitter:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
 
 <!-- Favicon set -->
@@ -25,10 +25,35 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#333C46">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PerformingGroup",
+  "name": "Wyrd Voices",
+  "alternateName": "Wyrd Voices Choir",
+  "description": "Northampton's alternative community choir. No auditions, no need to read music, queer-welcoming.",
+  "url": "https://wyrdvoices.co.uk/",
+  "logo": "https://wyrdvoices.co.uk/assets/img/logo-horizontal-cream.png",
+  "image": "https://wyrdvoices.co.uk/assets/img/social-sharing.png",
+  "email": "matt@wyrdvoices.co.uk",
+  "areaServed": "Northampton, UK",
+  "location": {
+    "@type": "Place",
+    "name": "The Black Diamond",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lower Harding Street",
+      "addressLocality": "Northampton",
+      "postalCode": "NN1 2JL",
+      "addressCountry": "GB"
+    }
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -84,7 +109,8 @@
     z-index:2;
     width:min(60vw, 480px);
     height:auto;
-    margin:8vh auto 0;
+    margin:auto;
+    padding:2.5rem 0;
   }
   .hero-band{
     position:relative;
@@ -322,7 +348,7 @@
     gap:1rem;
     flex-wrap:wrap;
   }
-  .nav-logo{height:40px; width:auto; object-fit:contain; object-position:left center;}
+  .nav-logo{height:44px; width:auto; object-fit:contain; object-position:left center;}
   .nav-links{display:flex; gap:1.75rem; align-items:center; flex-wrap:wrap;}
   .nav-links a{
     color:var(--cream);
@@ -336,41 +362,215 @@
   @media (max-width:480px){
     .sitenav-inner{justify-content:center; text-align:center;}
   }
+
+  /* ---------- Layout tweaks: bigger text, tighter hero, wider content on large screens ---------- */
+  html{font-size:112.5%;}
+  @media (min-width:1100px){
+    html{font-size:125%;}
+    .section-inner, .hero-band-inner, .photo-grid, .photo-credit, .about-grid, .sitenav-inner{max-width:1280px;}
+    .hero{min-height:min(calc(100vh - 60px), 820px);}
+    .hero-logo{width:min(40vw, 560px);}
+    .twocol > div > div{max-width:600px;}
+    .about-grid{grid-template-columns:1fr 360px;}
+    .about p{max-width:720px;}
+  }
+  @media (min-width:1600px){ html{font-size:137.5%;} }
+
+  /* Headings: softer, more readable serif */
+  h1,h2,h3{font-family:'Fraunces', Georgia, serif; font-weight:600; letter-spacing:0; line-height:1.15;}
+
+  /* Hero: logo centred in the space above the text band, height capped at every width */
+  .hero{min-height:min(calc(100svh - 60px), 760px);}
+  .hero-logo{margin:auto; padding:2rem 0;}
+
+  /* Alignment: every section's content starts at the same left edge */
+  .twocol > div > div{margin:0; max-width:620px;}
+  @media (min-width:1100px){
+    .col-what > div{margin-left:max(0px, calc((100vw - 1280px) / 2));}
+  }
+  .about-grid{align-items:start;}
+  .about img{max-width:360px; justify-self:start;}
+  @media (min-width:1100px){ .about img{justify-self:end;} }
+
+  /* Mailchimp form: flush left with the rest of the footer */
+  #mc_embed_signup form{padding:0 !important; margin:0 !important;}
+  #mc_embed_signup #mc_embed_signup_scroll{padding:0 !important;}
+  #mc_embed_signup .indicates-required{text-align:left !important; float:none !important; margin:0 0 0.75rem 0 !important; padding:0 !important;}
+  #mc_embed_signup .mc-field-group{padding:0 !important; min-height:0 !important; width:100% !important;}
+  #mc_embed_signup .clear.foot, #mc_embed_signup .optionalParent{margin:0 !important; padding:0 !important;}
+  #mc_embed_signup .refferal_badge{display:none !important;}
+
+  /* Announcement strip */
+  .announce{background:var(--black); color:var(--cream); text-align:center; padding:0.7rem 1.5rem; font-size:0.95rem; line-height:1.4;}
+  .announce a{font-weight:700; margin-left:0.6rem; white-space:nowrap;}
+  /* Hero join button */
+  .hero-btn{margin-top:2rem; background:var(--cream); color:var(--night); border-color:var(--cream);}
+  .hero-btn:hover{background:transparent; color:var(--cream);}
+  /* Higher-contrast band */
+  .band-join{background:#5F6967;}
+  /* Footer privacy note */
+  .privacy-note{max-width:420px; font-size:0.8rem; opacity:0.65; margin-top:0.75rem;}
+
+  /* Colour flow: light to dark down the page */
+  .band-try{background:#667371;}
+  .band-join{background:var(--slate);}
+  .about{background:var(--night);}
+
+  /* Colour rhythm: dark / light alternation */
+  .band-try{background:var(--slate); color:var(--cream);}
+  .band-join{background:var(--cream); color:var(--night);}
+  .band-join h2{color:var(--night);}
+  .band-join .btn{border-color:var(--night); color:var(--cream); background:var(--night);}
+  .band-join .btn:hover{background:transparent; color:var(--night);}
+  .about{background:var(--night);}
+
+  /* Photos + info strip: translucent night overlay over the birds, like the hero band */
+  .photos, .band-info{
+    background:linear-gradient(rgba(43,51,60,0.80), rgba(43,51,60,0.80)), url('assets/img/hero-birds.jpg') center 70%/cover no-repeat;
+    color:var(--cream);
+  }
+  .photos{padding-bottom:1rem;}
+  .photo-credit{color:var(--cream); opacity:0.7;}
+  .band-info{padding:2rem 1.5rem 3rem;}
+  .band-info a{color:var(--cream);}
+
+
+  /* Birds showing through the darker blocks */
+  .ethos{background:linear-gradient(rgba(82,96,104,0.94), rgba(82,96,104,0.94)), url('assets/img/hero-birds.jpg') center 15%/cover no-repeat;}
+  .band-try{background:linear-gradient(rgba(82,96,104,0.95), rgba(82,96,104,0.95)), url('assets/img/hero-birds.jpg') center 85%/cover no-repeat;}
+  .about{background:linear-gradient(rgba(51,60,70,0.88), rgba(51,60,70,0.88)), url('assets/img/hero-birds.jpg') center 45%/cover no-repeat;}
+  .footer{background:linear-gradient(rgba(27,32,38,0.92), rgba(27,32,38,0.92)), url('assets/img/hero-birds.jpg') center 60%/cover no-repeat;}
+
+  /* Fixed sky: the birds stay put while the page scrolls over them */
+  .photos{background:linear-gradient(rgba(43,51,60,0.80), rgba(43,51,60,0.80)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed;}
+  .ethos{background:linear-gradient(rgba(82,96,104,0.94), rgba(82,96,104,0.94)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed;}
+  .band-try{background:linear-gradient(rgba(82,96,104,0.95), rgba(82,96,104,0.95)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed;}
+  .about{background:linear-gradient(rgba(51,60,70,0.88), rgba(51,60,70,0.88)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed;}
+  .footer{background:linear-gradient(rgba(27,32,38,0.92), rgba(27,32,38,0.92)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed;}
+  @media (max-width:900px){ /* phones ignore fixed backgrounds; fall back to normal scrolling */
+    .photos,.ethos,.band-try,.about,.footer{background-attachment:scroll;}
+  }
+
+  /* Hero joins the fixed sky so the whole page shares one background */
+  .hero{background-image:url('assets/img/hero-birds.jpg'); background-color:#2b333c; background-size:cover; background-position:center; background-repeat:no-repeat; background-attachment:fixed;}
+  @media (max-width:900px){ .hero{background-attachment:scroll; background-position:center 20%;} }
+  /* Nav and concert banner stick together at the top */
+  .stickytop{position:sticky; top:0; z-index:100;}
+  .stickytop .sitenav{position:static;}
+
+  /* Tighter space around the main logo */
+  .hero{min-height:min(calc(100svh - 60px), 680px);}
+  .hero-logo{padding:0.5rem 0;}
+  @media (min-width:1100px){ .hero{min-height:min(calc(100svh - 60px), 720px);} }
+  /* Horizontal logo lockup: bird left of the wordmark */
+  .hero-logo{width:min(86vw, 620px); padding:3rem 0; margin:auto auto auto calc(1.5rem + max(0px, (100vw - 3rem - 1100px) / 2));}
+  @media (min-width:1100px){ .hero-logo{width:min(46vw, 700px); padding:3.5rem 0; margin-left:calc(1.5rem + max(0px, (100vw - 3rem - 1280px) / 2));} }
+  @media (min-width:1100px){ .hero{min-height:min(calc(100svh - 60px), 720px);} }
+
+  /* ---------- Readability pass ---------- */
+  /* Intro block */
+  .ethos .section-inner{display:block;}
+  .ethos .ethos-lead{font-size:1.45rem; line-height:1.45; max-width:30em; margin-bottom:2rem;}
+  .ethos .points{list-style:none; margin:0 0 1.5rem 0; padding:0;}
+  .ethos .points li{font-size:1.2rem; line-height:1.4; padding:0.15rem 0 0.15rem 1rem; margin-bottom:1.1rem; border-left:3px solid rgba(255,248,237,0.55);}
+  .ethos .points li:last-child{margin-bottom:0;}
+  .ethos .ethos-more{font-size:1rem; opacity:0.9; max-width:none; margin:0;}
+  @media (min-width:1100px){
+    .ethos .section-inner{display:grid; grid-template-columns:1.3fr 1fr; column-gap:4rem; align-items:start; grid-template-rows:auto;}
+    .ethos .ethos-lead{grid-column:1; grid-row:1; font-size:1.7rem; margin-bottom:0;}
+    .ethos .ethos-side{grid-column:2; grid-row:1; padding-top:0.4rem;}
+  }
+  /* What We Sing: more air between points */
+  .feather-line{margin-bottom:1.5rem;}
+  /* When We Sing: stacked facts */
+  .when-list{margin-top:1.25rem;}
+  .when-list > div{margin-bottom:1.1rem;}
+  .when-list dt{font-size:0.8rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; opacity:0.7;}
+  .when-list dd{font-size:1.15rem; font-weight:600; margin:0.1rem 0 0;}
+  /* Dark blocks: slightly larger, more open body text */
+  .band-try p, .about p, .footer p{font-size:1.15rem; line-height:1.6;}
+  .about p{max-width:34em;}
+  .ethos .ethos-more a{font-weight:700; text-decoration:underline; color:var(--cream);}
+
+  /* Confident hero tagline */
+  .hero-band .hero-tagline{font-size:clamp(1.5rem, 3.6vw, 2.1rem); font-weight:600; line-height:1.25; max-width:none; margin-bottom:0;}
+
+  /* Hero supporting line */
+  .hero-band .hero-lead{font-size:1.2rem; line-height:1.5; max-width:34em; margin:0.9rem 0 0;}
+  /* Intro block is now just the key points */
+  .ethos .section-inner{display:block !important;}
+  .ethos .ethos-side{padding-top:0;}
+  @media (min-width:1100px){
+    .ethos .points{display:grid; grid-template-columns:repeat(3, 1fr); column-gap:3rem; margin-bottom:2rem;}
+    .ethos .points li{margin-bottom:0;}
+  }
+
+  .ethos .ethos-title{font-size:clamp(2.2rem, 6vw, 3rem); color:var(--cream); margin-bottom:1.5rem;}
+
+  /* Blackbird bullets instead of the side bar */
+  .ethos .points li{border-left:none; padding-left:0; display:flex; gap:0.7rem; align-items:flex-start;}
+  .ethos .points li::before{content:"🪶"; flex-shrink:0;}
+
+  /* ---------- Accessibility ---------- */
+  .sr-only{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+  .skip-link{position:absolute; left:0.75rem; top:-4rem; z-index:1000; background:var(--cream); color:var(--night); padding:0.7rem 1.1rem; font-weight:700; text-decoration:none; border-radius:2px;}
+  .skip-link:focus{top:0.75rem;}
+  a:focus-visible, button:focus-visible, input:focus-visible{outline:3px solid #FFD27A; outline-offset:3px;}
+  .ethos .points li::before{content:"🪶" / "";}
+  @media (prefers-reduced-motion: reduce){
+    .hero, .photos, .ethos, .band-try, .about, .footer{background-attachment:scroll !important;}
+    html{scroll-behavior:auto !important;}
+    *{transition:none !important; animation:none !important;}
+  }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- ============ SITE NAV ============ -->
-<nav class="sitenav">
+<div class="stickytop">
+<nav class="sitenav" aria-label="Main">
   <div class="sitenav-inner">
-    <a href="index.html"><img class="nav-logo" src="assets/img/logo-cream-trans.png" alt="Wyrd Voices home"></a>
+    <a href="index.html"><img class="nav-logo" src="assets/img/logo-bird-cream.png" alt="Wyrd Voices home"></a>
     <div class="nav-links">
       <a href="welcome.html">Welcome Pack</a>
-      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member <span class="sr-only">(opens in a new tab)</span></a>
     </div>
   </div>
 </nav>
 
 <!-- ============ HERO ============ -->
+<div class="announce" id="announce">
+  <span>Hear us live: Saturday 19 December at The Black Diamond Christmas Party, with Six Feet Apart.</span>
+  <a href="https://www.eventbrite.co.uk/e/the-black-diamond-christmas-party-with-six-feet-apart-19th-dec-tickets-1994550706856" target="_blank" rel="noopener">Get tickets <span class="sr-only">(opens in a new tab)</span></a>
+</div>
+</div>
+
 <header class="hero">
-  <img class="hero-logo" src="assets/img/logo-cream-trans.png" alt="Wyrd Voices" width="1563" height="1563">
+  <img class="hero-logo" src="assets/img/logo-horizontal-cream.png" alt="Wyrd Voices" width="1793" height="567">
   <div class="hero-band">
     <div class="hero-band-inner">
       <h1>Sing Strange.</h1>
-      <p>A new kind of community choir in Northampton offering something a little alternative.</p>
-      <p class="wyrd-def">Wyrd: strange, fated, other.</p>
+      <p class="hero-tagline">Northampton&rsquo;s alternative community choir.</p>
+      <p class="hero-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
+      <a class="btn hero-btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Join for Spring 2027 <span class="sr-only">(opens in a new tab)</span></a>
     </div>
   </div>
 </header>
 
-<main>
+<main id="main">
 <!-- ============ ETHOS ============ -->
 <section class="section ethos">
   <div class="section-inner">
-    <p>We sing at the intersection of the otherworldly, the overlooked, and the odd &mdash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
-    <p class="bold-line">No auditions.</p>
-    <p class="bold-line">You don&rsquo;t need to be able to read music.</p>
-    <p>Queer-welcoming. All genders and voice types welcome. 🌈</p>
+    <h2 class="ethos-title">For everyone.</h2>
+    <div class="ethos-side">
+      <ul class="points">
+        <li><strong>No auditions.</strong></li>
+        <li><strong>You don&rsquo;t need to be able to read music.</strong></li>
+        <li><strong>Queer-welcoming.</strong> Whatever your gender, whatever your voice type. <span role="img" aria-label="Pride flag and trans flag">🏳️‍🌈 🏳️‍⚧️</span></li>
+      </ul>
+      <p class="ethos-more">For more information about access, what to expect and current term dates please <a href="welcome.html">click here</a>!</p>
+    </div>
   </div>
 </section>
 
@@ -387,49 +587,47 @@
 </div>
 
 <!-- ============ INFO / CTA BANDS ============ -->
-<div class="band-info">
-  For more information about access, what to expect and current term dates please
-  <a href="welcome.html">click here</a>!
-</div>
-
-<div class="section band-join">
-  <div class="section-inner" style="text-align:center;">
-    <h2>Join Today.</h2>
-    <p style="margin:0 auto 1.75rem;">Become a member from <strong>£6.50</strong> per session. Student rate available. <strong>Membership for Spring 2027 now available.</strong></p>
-    <a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+<!-- ============ WHAT / WHEN WE SING ============ -->
+<div class="twocol">
+  <div class="col-what">
+    <div>
+      <h2>What We Sing.</h2>
+      <p>Wyrd Voices has no fixed genre &ndash; music choices are loosely led by the following&hellip;</p>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that have wyrd themes &ndash; gothic, magic, esoteric, supernatural.</span></div>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs by historically marginalised composers &ndash; women, LGBTQ+, global majority.</span></div>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that are musically unusual &ndash; odd harmonies, rhythms, structures.</span></div>
+    </div>
+  </div>
+  <div class="col-when">
+    <div>
+      <h2>When We Sing.</h2>
+      <p>We rehearse weekly during term time.</p>
+      <dl class="when-list">
+        <div><dt>Dates</dt><dd>Spring 2027: eleven sessions, 5 January to 23 March</dd></div>
+        <div><dt>Time</dt><dd>Tuesday 19:00&ndash;20:45 (doors open 18:45)</dd></div>
+        <div><dt>Where</dt><dd>The Black Diamond (NN1 2JL)</dd></div>
+      </dl>
+    </div>
   </div>
 </div>
 
 <div class="section band-try">
   <div class="section-inner" style="text-align:center;">
     <h2>Not sure? Try for free.</h2>
-    <p style="margin:0 auto 1.75rem;">Your first session is on us &mdash; no obligation, no commitment, no auditions. Simply drop us an email to let us know you&rsquo;re coming!</p>
+    <p style="margin:0 auto 1.75rem;">Your first session is on us &ndash; no obligation, no commitment, no auditions. Simply drop us an email to let us know you&rsquo;re coming!</p>
     <a class="btn" href="mailto:matt@wyrdvoices.co.uk">Email Us</a>
   </div>
 </div>
 
-<!-- ============ WHAT / WHEN WE SING ============ -->
-<div class="twocol">
-  <div class="col-what">
-    <div>
-      <h2>What We Sing.</h2>
-      <p>Wyrd Voices has no fixed genre &mdash; music choices are loosely led by the following&hellip;</p>
-      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that have wyrd themes &mdash; gothic, magic, esoteric, supernatural.</span></div>
-      <div class="feather-line"><span class="emoji">🪶</span><span>Songs by historically marginalised composers &mdash; women, LGBTQ+, global majority.</span></div>
-      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that are musically unusual &mdash; odd harmonies, rhythms, structures.</span></div>
-    </div>
-  </div>
-  <div class="col-when">
-    <div>
-      <h2>When We Sing.</h2>
-      <p>We rehearse weekly during term time. Spring 2027 will have eleven sessions, from 5 January to 23 March!</p>
-      <p class="when-detail">Tuesday 19:00&ndash;20:45 (doors open 18:45)</p>
-      <p class="when-detail">The Black Diamond (NN1 2JL)</p>
-    </div>
+<!-- ============ ABOUT MATT ============ -->
+<div class="section band-join">
+  <div class="section-inner" style="text-align:center;">
+    <h2>Join Today.</h2>
+    <p style="margin:0 auto 1.75rem;">Become a member from <strong>£6.50</strong> per session. Student rate available. <strong>Membership for Spring 2027 now available.</strong></p>
+    <a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member <span class="sr-only">(opens in a new tab)</span></a>
   </div>
 </div>
 
-<!-- ============ ABOUT MATT ============ -->
 <section class="section about">
   <div class="about-grid">
     <div>
@@ -446,7 +644,7 @@
   <div class="section-inner">
     <h2>Stay in touch.</h2>
     <p>Any questions? <a href="mailto:matt@wyrdvoices.co.uk">Drop Matt an email.</a></p>
-    <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram</a>.</p>
+    <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook <span class="sr-only">(opens in a new tab)</span></a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram <span class="sr-only">(opens in a new tab)</span></a>.</p>
 
     <div class="signup">
 <div id="mc_embed_shell">
@@ -476,6 +674,7 @@
     </div>
 </form>
 </div>
+<p class="privacy-note">We only use your email to send occasional Wyrd Voices updates, and you can unsubscribe at any time. Your details are stored with Mailchimp.</p>
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script type="text/javascript" src="//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script><script type="text/javascript">(function($) {window.fnames = new Array(); window.ftypes = new Array();fnames[0]='EMAIL';ftypes[0]='email';fnames[1]='FNAME';ftypes[1]='text';}(jQuery));var $mcj = jQuery.noConflict(true);</script></div>
 
@@ -490,9 +689,9 @@
           padding:0 !important;
         }
         #mc_embed_signup h2{
-          font-family:'Titillium Web', sans-serif !important;
-          font-weight:900 !important;
-          font-size:1.4rem !important;
+          font-family:'Fraunces', Georgia, serif !important;
+          font-weight:600 !important;
+          font-size:1.5rem !important;
           color:var(--cream) !important;
           margin-bottom:1rem !important;
           line-height:1.2 !important;
@@ -554,6 +753,7 @@
   <p>&copy; <span id="year"></span> Wyrd Voices</p>
 </div>
 
+<script>/* Hide the concert banner after 19 Dec 2026 */(function(){var b=document.getElementById('announce');if(b&&new Date()>=new Date(2026,11,20)){b.style.display='none';}})();</script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
