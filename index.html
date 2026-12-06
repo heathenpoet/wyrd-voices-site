@@ -465,6 +465,16 @@
 
   /* Confident hero tagline */
   .hero-band .hero-tagline{font-size:clamp(1.5rem, 3.6vw, 2.1rem); font-weight:600; line-height:1.25; max-width:none; margin-bottom:0;}
+
+  /* Hero supporting line */
+  .hero-band .hero-lead{font-size:1.2rem; line-height:1.5; max-width:34em; margin:0.9rem 0 0;}
+  /* Intro block is now just the key points */
+  .ethos .section-inner{display:block !important;}
+  .ethos .ethos-side{padding-top:0;}
+  @media (min-width:1100px){
+    .ethos .points{display:grid; grid-template-columns:repeat(3, 1fr); column-gap:3rem; margin-bottom:2rem;}
+    .ethos .points li{margin-bottom:0;}
+  }
 </style>
 </head>
 <body>
@@ -494,6 +504,7 @@
     <div class="hero-band-inner">
       <h1>Sing Strange.</h1>
       <p class="hero-tagline">Northampton&rsquo;s alternative community choir.</p>
+      <p class="hero-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
       <a class="btn hero-btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Join for Spring 2027</a>
     </div>
   </div>
@@ -503,7 +514,6 @@
 <!-- ============ ETHOS ============ -->
 <section class="section ethos">
   <div class="section-inner">
-    <p class="ethos-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
     <div class="ethos-side">
       <ul class="points">
         <li><strong>No auditions.</strong></li>
