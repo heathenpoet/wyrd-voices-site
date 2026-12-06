@@ -544,10 +544,12 @@
   <span>Hear us live: Saturday 19 December at The Black Diamond Christmas Party, with Six Feet Apart.</span>
   <a href="https://www.eventbrite.co.uk/e/the-black-diamond-christmas-party-with-six-feet-apart-19th-dec-tickets-1994550706856" target="_blank" rel="noopener">Get tickets <span class="sr-only">(opens in a new tab)</span></a>
 </div>
+<div class="logoblock">
+  <img class="hero-logo" src="assets/img/logo-horizontal-cream.png" alt="Wyrd Voices" width="1793" height="567">
+</div>
 </div>
 
 <header class="hero">
-  <img class="hero-logo" src="assets/img/logo-horizontal-cream.png" alt="Wyrd Voices" width="1793" height="567">
   <div class="hero-band">
     <div class="hero-band-inner">
       <h1>Sing Strange.</h1>
@@ -751,9 +753,14 @@
 
   /* Divider between logo block and intro: a cream bar */
   .hero-band{border-top:2px solid var(--cream);}
-  /* Sticky title block: the hero pins under the nav and the rest of the page slides over it */
-  header.hero{position:sticky; top:var(--stickyh, 104px); z-index:1;}
-  main, footer{position:relative; z-index:2;}
+  /* Sticky title block: logo block pins under nav + banner; everything else slides under it */
+  .logoblock{position:relative; background:linear-gradient(rgba(36,44,52,0.86), rgba(36,44,52,0.86)), url('assets/img/hero-birds.jpg') center/cover no-repeat fixed; border-bottom:2px solid var(--cream); padding:0.75rem 1.5rem; display:flex;}
+  .logoblock .hero-logo{width:min(70vw, 380px); padding:0; margin:0 auto 0 calc(max(0px, (100vw - 3rem - 1100px) / 2)); }
+  @media (min-width:1100px){ .logoblock .hero-logo{width:min(30vw, 440px); margin-left:calc(max(0px, (100vw - 3rem - 1280px) / 2));} }
+  @media (max-width:900px){ .logoblock{background-attachment:scroll;} }
+  header.hero{min-height:0; justify-content:flex-start; background-image:none; background-color:#2b333c;}
+  header.hero::before{display:none;}
+  .hero-band{border-top:0; background:rgba(36,44,52,0.97);}
 </style>
     </div>
   </div>
@@ -764,7 +771,6 @@
   <p>&copy; <span id="year"></span> Wyrd Voices</p>
 </div>
 
-<script>/* Pin the hero just below the sticky nav + banner */(function(){var t=document.querySelector('.stickytop'),h=document.querySelector('header.hero');function f(){if(t&&h){h.style.setProperty('--stickyh',t.offsetHeight+'px');}}f();window.addEventListener('resize',f);window.addEventListener('load',f);})();</script>
 <script>/* Hide the concert banner after 19 Dec 2026 */(function(){var b=document.getElementById('announce');if(b&&new Date()>=new Date(2026,11,20)){b.style.display='none';}})();</script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
