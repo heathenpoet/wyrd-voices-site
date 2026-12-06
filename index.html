@@ -772,6 +772,17 @@
   .stickytop .announce .announce-kicker{color:#FFC857; text-transform:uppercase; letter-spacing:0.08em; font-size:0.9em;}
   .stickytop .announce a{color:#FFC857;}
   .stickytop .announce a:hover{color:var(--cream);}
+
+  /* Phones: only the slim nav stays pinned; logo block and concert banner scroll away */
+  @media (max-width:700px){
+    .stickytop{display:contents;}
+    .stickytop::after{display:none;}
+    .stickytop .sitenav{position:sticky; top:0; z-index:100; padding:0.6rem 1rem;}
+    .sitenav-inner{flex-wrap:nowrap; justify-content:space-between; text-align:left; gap:0.75rem;}
+    .nav-links{gap:1rem; flex-wrap:nowrap;}
+    .nav-home, .nav-links a{font-size:0.85rem; white-space:nowrap;}
+    .logoblock{padding:0.75rem 1rem;}
+  }
 </style>
     </div>
   </div>
