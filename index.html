@@ -442,6 +442,30 @@
   .hero{min-height:min(calc(100svh - 60px), 680px);}
   .hero-logo{padding:0.5rem 0;}
   @media (min-width:1100px){ .hero{min-height:min(calc(100svh - 60px), 720px);} }
+
+  /* ---------- Readability pass ---------- */
+  /* Intro block */
+  .ethos .section-inner{display:block;}
+  .ethos .ethos-lead{font-size:1.45rem; line-height:1.45; max-width:30em; margin-bottom:2rem;}
+  .ethos .points{list-style:none; margin:0 0 1.5rem 0; padding:0;}
+  .ethos .points li{font-size:1.2rem; line-height:1.4; padding:0.15rem 0 0.15rem 1rem; margin-bottom:1.1rem; border-left:3px solid rgba(255,248,237,0.55);}
+  .ethos .points li:last-child{margin-bottom:0;}
+  .ethos .ethos-more{font-size:1rem; opacity:0.9; max-width:30em; margin:0;}
+  @media (min-width:1100px){
+    .ethos .section-inner{display:grid; grid-template-columns:1.3fr 1fr; column-gap:4rem; align-items:start; grid-template-rows:auto;}
+    .ethos .ethos-lead{grid-column:1; grid-row:1; font-size:1.7rem; margin-bottom:0;}
+    .ethos .ethos-side{grid-column:2; grid-row:1; padding-top:0.4rem;}
+  }
+  /* What We Sing: more air between points */
+  .feather-line{margin-bottom:1.5rem;}
+  /* When We Sing: stacked facts */
+  .when-list{margin-top:1.25rem;}
+  .when-list > div{margin-bottom:1.1rem;}
+  .when-list dt{font-size:0.8rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; opacity:0.7;}
+  .when-list dd{font-size:1.15rem; font-weight:600; margin:0.1rem 0 0;}
+  /* Dark blocks: slightly larger, more open body text */
+  .band-try p, .about p, .footer p{font-size:1.15rem; line-height:1.6;}
+  .about p{max-width:34em;}
 </style>
 </head>
 <body>
@@ -481,11 +505,15 @@
 <!-- ============ ETHOS ============ -->
 <section class="section ethos">
   <div class="section-inner">
-    <p>We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
-    <p class="bold-line">No auditions.</p>
-    <p class="bold-line">You don&rsquo;t need to be able to read music.</p>
-    <p>Queer-welcoming. All genders and voice types welcome. 🌈</p>
-    <p class="ethos-more">For more information about access, what to expect and current term dates please <a href="welcome.html">click here</a>!</p>
+    <p class="ethos-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
+    <div class="ethos-side">
+      <ul class="points">
+        <li><strong>No auditions.</strong></li>
+        <li><strong>You don&rsquo;t need to be able to read music.</strong></li>
+        <li><strong>Queer-welcoming.</strong> All genders and voice types welcome. 🌈</li>
+      </ul>
+      <p class="ethos-more">For more information about access, what to expect and current term dates please <a href="welcome.html">click here</a>!</p>
+    </div>
   </div>
 </section>
 
@@ -516,9 +544,12 @@
   <div class="col-when">
     <div>
       <h2>When We Sing.</h2>
-      <p>We rehearse weekly during term time. Spring 2027 will have eleven sessions, from 5 January to 23 March!</p>
-      <p class="when-detail">Tuesday 19:00&ndash;20:45 (doors open 18:45)</p>
-      <p class="when-detail">The Black Diamond (NN1 2JL)</p>
+      <p>We rehearse weekly during term time.</p>
+      <dl class="when-list">
+        <div><dt>Dates</dt><dd>Spring 2027: eleven sessions, 5 January to 23 March</dd></div>
+        <div><dt>Time</dt><dd>Tuesday 19:00&ndash;20:45 (doors open 18:45)</dd></div>
+        <div><dt>Where</dt><dd>The Black Diamond (NN1 2JL)</dd></div>
+      </dl>
     </div>
   </div>
 </div>
