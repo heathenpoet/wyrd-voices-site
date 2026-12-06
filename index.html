@@ -401,6 +401,16 @@
   .band-join .btn{border-color:var(--night); color:var(--cream); background:var(--night);}
   .band-join .btn:hover{background:transparent; color:var(--night);}
   .about{background:var(--night);}
+
+  /* Photos + info strip: translucent night overlay over the birds, like the hero band */
+  .photos, .band-info{
+    background:linear-gradient(rgba(43,51,60,0.80), rgba(43,51,60,0.80)), url('assets/img/hero-birds.jpg') center 70%/cover no-repeat;
+    color:var(--cream);
+  }
+  .photos{padding-bottom:1rem;}
+  .photo-credit{color:var(--cream); opacity:0.7;}
+  .band-info{padding:2rem 1.5rem 3rem;}
+  .band-info a{color:var(--cream);}
 </style>
 </head>
 <body>
