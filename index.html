@@ -437,6 +437,11 @@
   /* Nav and concert banner stick together at the top */
   .stickytop{position:sticky; top:0; z-index:100;}
   .stickytop .sitenav{position:static;}
+
+  /* Tighter space around the main logo */
+  .hero{min-height:min(calc(100svh - 60px), 680px);}
+  .hero-logo{padding:0.5rem 0;}
+  @media (min-width:1100px){ .hero{min-height:min(calc(100svh - 60px), 720px);} }
 </style>
 </head>
 <body>
