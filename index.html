@@ -84,7 +84,8 @@
     z-index:2;
     width:min(60vw, 480px);
     height:auto;
-    margin:8vh auto 0;
+    margin:auto;
+    padding:2.5rem 0;
   }
   .hero-band{
     position:relative;
@@ -343,7 +344,7 @@
     html{font-size:125%;}
     .section-inner, .hero-band-inner, .photo-grid, .photo-credit, .about-grid, .sitenav-inner{max-width:1280px;}
     .hero{min-height:min(calc(100vh - 60px), 820px);}
-    .hero-logo{width:min(40vw, 560px); margin-top:6vh;}
+    .hero-logo{width:min(40vw, 560px);}
     .twocol > div > div{max-width:600px;}
     .ethos .section-inner{display:grid; grid-template-columns:1.3fr 1fr; grid-template-rows:auto auto auto 1fr; column-gap:4rem; row-gap:0; align-items:start;}
     .ethos .section-inner p:first-child{grid-column:1; grid-row:1 / span 4; font-size:1.6rem; line-height:1.4; max-width:none;}
@@ -355,6 +356,10 @@
 
   /* Headings: softer, more readable serif */
   h1,h2,h3{font-family:'Fraunces', Georgia, serif; font-weight:600; letter-spacing:0; line-height:1.15;}
+
+  /* Hero: logo centred in the space above the text band, height capped at every width */
+  .hero{min-height:min(calc(100svh - 60px), 760px);}
+  .hero-logo{margin:auto; padding:2rem 0;}
 </style>
 </head>
 <body>
