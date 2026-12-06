@@ -420,11 +420,16 @@
   .band-try{background:linear-gradient(rgba(82,96,104,0.88), rgba(82,96,104,0.88)), url('assets/img/hero-birds.jpg') center 85%/cover no-repeat;}
   .about{background:linear-gradient(rgba(51,60,70,0.88), rgba(51,60,70,0.88)), url('assets/img/hero-birds.jpg') center 45%/cover no-repeat;}
   .footer{background:linear-gradient(rgba(27,32,38,0.92), rgba(27,32,38,0.92)), url('assets/img/hero-birds.jpg') center 60%/cover no-repeat;}
+
+  /* Nav and concert banner stick together at the top */
+  .stickytop{position:sticky; top:0; z-index:100;}
+  .stickytop .sitenav{position:static;}
 </style>
 </head>
 <body>
 
 <!-- ============ SITE NAV ============ -->
+<div class="stickytop">
 <nav class="sitenav">
   <div class="sitenav-inner">
     <a href="index.html"><img class="nav-logo" src="assets/img/logo-bird-cream.png" alt="Wyrd Voices home"></a>
@@ -439,6 +444,7 @@
 <div class="announce">
   <span>Hear us live: Saturday 19 December at The Black Diamond Christmas Party, with Six Feet Apart.</span>
   <a href="https://www.eventbrite.co.uk/e/the-black-diamond-christmas-party-with-six-feet-apart-19th-dec-tickets-1994550706856" target="_blank" rel="noopener">Get tickets</a>
+</div>
 </div>
 
 <header class="hero">
