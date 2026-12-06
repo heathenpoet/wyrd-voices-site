@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wyrd Voices – Northampton's wyrdest new choir | Spring 2027 sign-up open</title>
-<meta name="description" content="Wyrd Voices is a new kind of community choir in Northampton offering something a little alternative. No auditions. Queer-welcoming. Whatever your gender, whatever your voice type.">
+<title>Wyrd Voices – Northampton's alternative community choir | Spring 2027 sign-up open</title>
+<meta name="description" content="Northampton's alternative community choir. No auditions, no need to read music, queer-welcoming. Hear us live on 19 December and join for Spring 2027.">
 <link rel="canonical" href="https://wyrdvoices.co.uk/">
 
 <!-- Social sharing (Facebook/LinkedIn/WhatsApp etc via Open Graph, X/Twitter via its own card tags) -->
@@ -25,6 +25,31 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#333C46">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PerformingGroup",
+  "name": "Wyrd Voices",
+  "alternateName": "Wyrd Voices Choir",
+  "description": "Northampton's alternative community choir. No auditions, no need to read music, queer-welcoming.",
+  "url": "https://wyrdvoices.co.uk/",
+  "logo": "https://wyrdvoices.co.uk/assets/img/logo-horizontal-cream.png",
+  "image": "https://wyrdvoices.co.uk/assets/img/social-sharing.png",
+  "email": "matt@wyrdvoices.co.uk",
+  "areaServed": "Northampton, UK",
+  "location": {
+    "@type": "Place",
+    "name": "The Black Diamond",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lower Harding Street",
+      "addressLocality": "Northampton",
+      "postalCode": "NN1 2JL",
+      "addressCountry": "GB"
+    }
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -485,26 +510,39 @@
   /* Blackbird bullets instead of the side bar */
   .ethos .points li{border-left:none; padding-left:0; display:flex; gap:0.7rem; align-items:flex-start;}
   .ethos .points li::before{content:"🪶"; flex-shrink:0;}
+
+  /* ---------- Accessibility ---------- */
+  .sr-only{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+  .skip-link{position:absolute; left:0.75rem; top:-4rem; z-index:1000; background:var(--cream); color:var(--night); padding:0.7rem 1.1rem; font-weight:700; text-decoration:none; border-radius:2px;}
+  .skip-link:focus{top:0.75rem;}
+  a:focus-visible, button:focus-visible, input:focus-visible{outline:3px solid #FFD27A; outline-offset:3px;}
+  .ethos .points li::before{content:"🪶" / "";}
+  @media (prefers-reduced-motion: reduce){
+    .hero, .photos, .ethos, .band-try, .about, .footer{background-attachment:scroll !important;}
+    html{scroll-behavior:auto !important;}
+    *{transition:none !important; animation:none !important;}
+  }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- ============ SITE NAV ============ -->
 <div class="stickytop">
-<nav class="sitenav">
+<nav class="sitenav" aria-label="Main">
   <div class="sitenav-inner">
     <a href="index.html"><img class="nav-logo" src="assets/img/logo-bird-cream.png" alt="Wyrd Voices home"></a>
     <div class="nav-links">
       <a href="welcome.html">Welcome Pack</a>
-      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member <span class="sr-only">(opens in a new tab)</span></a>
     </div>
   </div>
 </nav>
 
 <!-- ============ HERO ============ -->
-<div class="announce">
+<div class="announce" id="announce">
   <span>Hear us live: Saturday 19 December at The Black Diamond Christmas Party, with Six Feet Apart.</span>
-  <a href="https://www.eventbrite.co.uk/e/the-black-diamond-christmas-party-with-six-feet-apart-19th-dec-tickets-1994550706856" target="_blank" rel="noopener">Get tickets</a>
+  <a href="https://www.eventbrite.co.uk/e/the-black-diamond-christmas-party-with-six-feet-apart-19th-dec-tickets-1994550706856" target="_blank" rel="noopener">Get tickets <span class="sr-only">(opens in a new tab)</span></a>
 </div>
 </div>
 
@@ -515,12 +553,12 @@
       <h1>Sing Strange.</h1>
       <p class="hero-tagline">Northampton&rsquo;s alternative community choir.</p>
       <p class="hero-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
-      <a class="btn hero-btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Join for Spring 2027</a>
+      <a class="btn hero-btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Join for Spring 2027 <span class="sr-only">(opens in a new tab)</span></a>
     </div>
   </div>
 </header>
 
-<main>
+<main id="main">
 <!-- ============ ETHOS ============ -->
 <section class="section ethos">
   <div class="section-inner">
@@ -529,7 +567,7 @@
       <ul class="points">
         <li><strong>No auditions.</strong></li>
         <li><strong>You don&rsquo;t need to be able to read music.</strong></li>
-        <li><strong>Queer-welcoming.</strong> Whatever your gender, whatever your voice type. 🏳️‍🌈 🏳️‍⚧️</li>
+        <li><strong>Queer-welcoming.</strong> Whatever your gender, whatever your voice type. <span role="img" aria-label="Pride flag and trans flag">🏳️‍🌈 🏳️‍⚧️</span></li>
       </ul>
       <p class="ethos-more">For more information about access, what to expect and current term dates please <a href="welcome.html">click here</a>!</p>
     </div>
@@ -586,7 +624,7 @@
   <div class="section-inner" style="text-align:center;">
     <h2>Join Today.</h2>
     <p style="margin:0 auto 1.75rem;">Become a member from <strong>£6.50</strong> per session. Student rate available. <strong>Membership for Spring 2027 now available.</strong></p>
-    <a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+    <a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member <span class="sr-only">(opens in a new tab)</span></a>
   </div>
 </div>
 
@@ -606,7 +644,7 @@
   <div class="section-inner">
     <h2>Stay in touch.</h2>
     <p>Any questions? <a href="mailto:matt@wyrdvoices.co.uk">Drop Matt an email.</a></p>
-    <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram</a>.</p>
+    <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook <span class="sr-only">(opens in a new tab)</span></a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram <span class="sr-only">(opens in a new tab)</span></a>.</p>
 
     <div class="signup">
 <div id="mc_embed_shell">
@@ -715,6 +753,7 @@
   <p>&copy; <span id="year"></span> Wyrd Voices</p>
 </div>
 
+<script>/* Hide the concert banner after 19 Dec 2026 */(function(){var b=document.getElementById('announce');if(b&&new Date()>=new Date(2026,11,20)){b.style.display='none';}})();</script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
