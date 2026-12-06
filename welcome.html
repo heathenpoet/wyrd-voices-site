@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome Pack — Wyrd Voices</title>
+<meta name="description" content="Everything you need to know before your first Wyrd Voices rehearsal: timetable, venue, access, what to bring, and how to join.">
+<link rel="canonical" href="https://wyrdvoices.co.uk/welcome.html">
+
+<meta property="og:title" content="Wyrd Voices — Welcome Pack">
+<meta property="og:description" content="Everything you need to know before you arrive.">
+<meta property="og:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
+<meta property="og:url" content="https://wyrdvoices.co.uk/welcome.html">
+<meta property="og:site_name" content="Wyrd Voices">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wyrd Voices — Welcome Pack">
+<meta name="twitter:description" content="Everything you need to know before you arrive.">
+<meta name="twitter:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
+
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#333C46">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#FFF8ED;
+    --warm-grey:#C8BFB0;
+    --mid-grey:#8A8F8E;
+    --slate:#526068;
+    --night:#333C46;
+    --black:#1b2026;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Titillium Web', sans-serif;
+    background:var(--cream);
+    color:var(--night);
+    line-height:1.6;
+  }
+  img{max-width:100%; height:auto; display:block;}
+  a{color:inherit;}
+  h1,h2,h3{
+    font-family:'Titillium Web', sans-serif;
+    font-weight:900;
+    line-height:1.1;
+    letter-spacing:-0.01em;
+  }
+  .btn{
+    display:inline-block;
+    border:2px solid var(--cream);
+    color:var(--cream);
+    text-decoration:none;
+    padding:0.9rem 1.8rem;
+    font-weight:700;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    font-size:0.9rem;
+    transition:background 0.2s ease, color 0.2s ease;
+  }
+  .btn:hover{background:var(--cream); color:var(--slate);}
+
+  /* ---------- Site nav (shared across pages) ---------- */
+  .sitenav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:var(--night);
+    padding:0.6rem 1.5rem;
+  }
+  .sitenav-inner{
+    max-width:1100px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    flex-wrap:wrap;
+  }
+  .nav-logo{height:40px; width:auto; object-fit:contain; object-position:left center;}
+  .nav-links{display:flex; gap:1.75rem; align-items:center; flex-wrap:wrap;}
+  .nav-links a{
+    color:var(--cream);
+    text-decoration:none;
+    font-size:0.95rem;
+    font-weight:600;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+  }
+  .nav-links a:hover{border-bottom-color:var(--cream);}
+  @media (max-width:480px){
+    .sitenav-inner{justify-content:center; text-align:center;}
+  }
+
+  /* ---------- Sections ---------- */
+  .section{padding:3.5rem 1.5rem;}
+  .section-inner{max-width:1100px; margin:0 auto;}
+  .section-inner .prose{max-width:680px;}
+
+  .band-cream{background:var(--cream); color:var(--night);}
+  .band-slate{background:var(--slate); color:var(--cream);}
+  .band-warm{background:var(--warm-grey); color:var(--night);}
+  .band-night{background:var(--night); color:var(--cream);}
+  .band-black{background:var(--black); color:var(--cream);}
+
+  h2.section-title{
+    font-size:clamp(1.8rem, 4vw, 2.4rem);
+    margin-bottom:1.25rem;
+  }
+  h3.sub-title{
+    font-size:1.3rem;
+    margin:1.75rem 0 0.75rem;
+  }
+  h3.sub-title:first-of-type{margin-top:0;}
+  .prose p{margin-bottom:1rem; font-size:1.05rem; max-width:680px;}
+  .prose a{text-decoration:underline; font-weight:700;}
+
+  /* Hero */
+  .welcome-hero p.lede{
+    font-size:1.3rem;
+    max-width:680px;
+  }
+
+  /* Timetable */
+  .timetable-list{
+    list-style:none;
+    display:grid;
+    gap:0.6rem;
+    max-width:520px;
+    margin-top:1rem;
+  }
+  .timetable-list li{
+    background:rgba(255,248,237,0.08);
+    border:1px solid rgba(255,248,237,0.25);
+    padding:0.75rem 1rem;
+    font-size:1rem;
+  }
+
+  /* When / Where detail rows */
+  .detail-row{
+    font-weight:700;
+    margin-bottom:0.4rem;
+  }
+
+  /* What to bring list */
+  .bring-list{
+    list-style:none;
+    display:grid;
+    gap:0.75rem;
+    max-width:520px;
+    margin:1rem 0 1.5rem;
+  }
+  .bring-list li{font-size:1.05rem;}
+
+  /* Two column layout for Where/Access on wider screens */
+  .two-up{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2.5rem;
+  }
+  .two-up .prose{max-width:none;}
+
+  @media (max-width:760px){
+    .two-up{grid-template-columns:1fr;}
+  }
+
+  /* Footer / credits */
+  .footer-mini{
+    text-align:center;
+    padding:2rem 1.5rem;
+    font-size:0.8rem;
+    color:rgba(255,248,237,0.55);
+  }
+</style>
+</head>
+<body>
+
+<nav class="sitenav">
+  <div class="sitenav-inner">
+    <a href="index.html"><img class="nav-logo" src="assets/img/logo-cream-trans.png" alt="Wyrd Voices home"></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ WELCOME ============ -->
+<section class="section band-cream welcome-hero">
+  <div class="section-inner">
+    <h1 class="section-title">Welcome.</h1>
+    <p class="lede">We&rsquo;re so glad you&rsquo;re coming &mdash; here&rsquo;s everything you need to know before you arrive.</p>
+  </div>
+</section>
+
+<!-- ============ TIMETABLE + WHEN ============ -->
+<section class="section band-slate">
+  <div class="section-inner two-up">
+    <div class="prose">
+      <h2 class="section-title">Spring 2027 Timetable.</h2>
+      <ul class="timetable-list">
+        <li>January 5, 12, 19, 26</li>
+        <li>February 2, 9, 23 <strong>(no session 16 Feb, half term)</strong></li>
+        <li>March 2, 9, 16, 23</li>
+      </ul>
+    </div>
+    <div class="prose">
+      <h2 class="section-title">When.</h2>
+      <p>Tuesday evenings, roughly following the three school terms.</p>
+      <p>Rehearsal starts at 19:00, doors open at 18:45. Please don&rsquo;t arrive any earlier as we&rsquo;ll be setting up the room &mdash; thanks!</p>
+      <p>We have a short break approximately half-way through, and the rehearsal ends at 20:45.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE + ACCESS ============ -->
+<section class="section band-warm">
+  <div class="section-inner two-up">
+    <div class="prose">
+      <h2 class="section-title">Where.</h2>
+      <p>The Black Diamond &mdash; Lower Harding Street, Northampton, NN1 2JL</p>
+      <p>There are parking spaces we can use at the front of the venue, and also outside The Vintage Retreat immediately next door. These two areas are divided by bollards, so approach via Spring Lane for The Black Diamond (fewer spaces) or Compton Street for The Vintage Retreat (next door, more spaces).</p>
+      <p>The location is a ten minute walk from the train station or the centre of town.</p>
+    </div>
+    <div class="prose">
+      <h2 class="section-title">Access, loos.</h2>
+      <p>We rehearse in The Black Diamond&rsquo;s smaller room, which has step-free access. If you have any access needs or questions, please <a href="mailto:matt@wyrdvoices.co.uk?subject=Accessibility">let us know</a>.</p>
+      <p>Toilets (male, female and gender-neutral disabled) are also step-free.</p>
+      <p>We are very happy to welcome carers for free.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT TO BRING ============ -->
+<section class="section band-cream">
+  <div class="section-inner">
+    <div class="prose">
+      <h2 class="section-title">What to bring.</h2>
+      <ul class="bring-list">
+        <li>🪶 Water bottle (tap water refill available)</li>
+        <li>🪶 Pencil (for making any notes in your music)</li>
+        <li>🪶 Dress comfortably</li>
+      </ul>
+      <p>Music and a folder will be provided &mdash; we use sheet music, but there&rsquo;s no expectation to read musical notation as all parts will be taught. Music is printed in A4 format on white paper &mdash; if you require coloured paper, enlarged copies, or other adjustments please <a href="mailto:matt@wyrdvoices.co.uk?subject=Copies">reach out</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERFORMANCES + MEMBERSHIP ============ -->
+<section class="section band-slate">
+  <div class="section-inner two-up">
+    <div class="prose">
+      <h2 class="section-title">Performances.</h2>
+      <p>Wyrd Voices is a brand new choir &mdash; we hope to offer exciting gig opportunities as we become established. Initially, informal end-of-term sharing concerts at our beautiful venue, but we have bigger plans going forward.</p>
+    </div>
+    <div class="prose">
+      <h2 class="section-title">Becoming a member.</h2>
+      <p>Your taster session is free, with no obligation.</p>
+      <p>Membership is paid termly, with flexible rates.</p>
+      <p style="margin-top:1.5rem;"><a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Sign Up</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GET IN TOUCH ============ -->
+<section class="section band-night">
+  <div class="section-inner">
+    <div class="prose">
+      <h2 class="section-title">Get in touch.</h2>
+      <p>Any concerns or questions, please just email Matt &mdash; <a href="mailto:matt@wyrdvoices.co.uk">matt@wyrdvoices.co.uk</a></p>
+      <p style="margin-top:1.5rem;"><a href="index.html" style="text-decoration:underline; font-weight:700;">&larr; Back to the Wyrd Voices homepage</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="band-black footer-mini">
+  <p>&copy; <span id="year"></span> Wyrd Voices</p>
+</div>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

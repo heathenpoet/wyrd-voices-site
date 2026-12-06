@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wyrd Voices — Northampton's wyrdest new choir</title>
+<meta name="description" content="Wyrd Voices is a new kind of community choir in Northampton offering something a little alternative. No auditions. Queer-welcoming. All genders and voice types welcome.">
+<link rel="canonical" href="https://wyrdvoices.co.uk/">
+
+<!-- Social sharing (Facebook/LinkedIn/WhatsApp etc via Open Graph, X/Twitter via its own card tags) -->
+<meta property="og:title" content="Wyrd Voices — Sing Strange.">
+<meta property="og:description" content="A new kind of community choir in Northampton offering something a little alternative.">
+<meta property="og:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
+<meta property="og:url" content="https://wyrdvoices.co.uk/">
+<meta property="og:site_name" content="Wyrd Voices">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wyrd Voices — Sing Strange.">
+<meta name="twitter:description" content="A new kind of community choir in Northampton offering something a little alternative.">
+<meta name="twitter:image" content="https://wyrdvoices.co.uk/assets/img/social-sharing.png">
+
+<!-- Favicon set -->
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#333C46">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#FFF8ED;
+    --warm-grey:#C8BFB0;
+    --mid-grey:#8A8F8E;
+    --slate:#526068;
+    --night:#333C46;
+    --black:#1b2026;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Titillium Web', sans-serif;
+    background:var(--cream);
+    color:var(--night);
+    line-height:1.6;
+  }
+  img{max-width:100%; height:auto; display:block;}
+  a{color:inherit;}
+
+  h1,h2,h3{
+    font-family:'Titillium Web', sans-serif;
+    font-weight:900;
+    line-height:1.05;
+    letter-spacing:-0.01em;
+  }
+  .section{
+    padding:4.5rem 1.5rem;
+  }
+  .section-inner{
+    max-width:1100px;
+    margin:0 auto;
+  }
+  .wide{max-width:1100px;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    min-height:calc(100vh - 60px);
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    background:#2b333c url('assets/img/hero-birds.jpg') center 20%/cover no-repeat;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(43,51,60,0.15) 0%, rgba(43,51,60,0.55) 70%, rgba(43,51,60,0.85) 100%);
+  }
+  .hero-logo{
+    position:relative;
+    z-index:2;
+    width:min(60vw, 480px);
+    height:auto;
+    margin:8vh auto 0;
+  }
+  .hero-band{
+    position:relative;
+    z-index:2;
+    background:rgba(51,60,70,0.72);
+    backdrop-filter:blur(2px);
+    padding:2.5rem 1.5rem 3rem;
+    text-align:left;
+  }
+  .hero-band-inner{max-width:1100px; margin:0 auto;}
+  .hero-band h1{
+    color:var(--cream);
+    font-size:clamp(2.5rem, 7vw, 4rem);
+    margin-bottom:1rem;
+  }
+  .hero-band p{
+    color:var(--cream);
+    font-size:1.15rem;
+    max-width:640px;
+    margin-bottom:0.75rem;
+  }
+  .hero-band .wyrd-def{
+    font-weight:700;
+  }
+
+  /* ---------- Welcome / ethos ---------- */
+  .ethos{
+    background:var(--slate);
+    color:var(--cream);
+  }
+  .ethos p{font-size:1.25rem; margin-bottom:1.5rem; max-width:720px;}
+  .ethos .bold-line{font-weight:700; font-size:1.25rem; margin-bottom:0.75rem; max-width:720px;}
+
+  .photos{
+    background:var(--warm-grey);
+    padding:3rem 1.5rem;
+  }
+  .photo-grid{
+    max-width:1100px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1.6fr 1fr;
+    grid-template-rows:auto auto;
+    gap:1rem;
+  }
+  .photo-grid img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:2px;
+  }
+  .photo-grid .ph-wide{grid-column:1; grid-row:1 / span 2;}
+  .photo-grid .ph-group{grid-column:2; grid-row:1;}
+  .photo-grid .ph-small{grid-column:2; grid-row:2; display:grid; grid-template-columns:1fr 1fr; gap:1rem;}
+  .photo-credit{
+    max-width:1100px;
+    margin:0.75rem auto 0;
+    font-size:0.9rem;
+    color:var(--night);
+    opacity:0.75;
+  }
+
+  /* ---------- CTA bands ---------- */
+  .band-info{
+    background:var(--warm-grey);
+    text-align:center;
+    padding:2.5rem 1.5rem;
+    font-size:1.1rem;
+  }
+  .band-info a{
+    font-weight:700;
+    text-decoration:underline;
+  }
+  .band-join{
+    background:var(--mid-grey);
+    color:var(--cream);
+  }
+  .band-try{
+    background:var(--slate);
+    color:var(--cream);
+  }
+  .band-join h2, .band-try h2{
+    font-size:clamp(2.2rem, 6vw, 3rem);
+    color:var(--cream);
+    margin-bottom:1.25rem;
+  }
+  .band-join p, .band-try p{
+    font-size:1.1rem;
+    max-width:520px;
+    margin-bottom:1.75rem;
+  }
+  .btn{
+    display:inline-block;
+    border:2px solid var(--cream);
+    color:var(--cream);
+    text-decoration:none;
+    padding:0.9rem 1.8rem;
+    font-weight:700;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    font-size:0.9rem;
+    transition:background 0.2s ease, color 0.2s ease;
+  }
+  .btn:hover{
+    background:var(--cream);
+    color:var(--slate);
+  }
+
+  /* ---------- What/When We Sing ---------- */
+  .twocol{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+  }
+  .twocol > div{
+    padding:3.5rem 1.5rem;
+  }
+  .twocol > div > div{
+    max-width:420px;
+    margin:0 auto;
+  }
+  .col-what{background:var(--cream); color:var(--night);}
+  .col-when{background:var(--warm-grey); color:var(--night);}
+  .twocol h2{font-size:2.2rem; margin-bottom:1.25rem;}
+  .twocol p{margin-bottom:1rem; font-size:1.05rem;}
+  .feather-line{display:flex; gap:0.6rem; margin-bottom:1rem; align-items:flex-start;}
+  .feather-line span.emoji{flex-shrink:0;}
+  .when-detail{font-weight:700; margin-bottom:0.4rem;}
+
+  /* ---------- About Matt ---------- */
+  .about{
+    background:var(--slate);
+    color:var(--cream);
+  }
+  .about-grid{
+    max-width:1100px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1fr 300px;
+    gap:2.5rem;
+    align-items:start;
+  }
+  .about p{max-width:600px;}
+  .about h2{font-size:2.6rem; margin-bottom:1.25rem; color:var(--cream);}
+  .about p{font-size:1.1rem;}
+  .about .headshot-placeholder{
+    width:100%;
+    aspect-ratio:3/4;
+    background:rgba(255,248,237,0.08);
+    border:1.5px dashed rgba(255,248,237,0.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-size:0.85rem;
+    color:var(--cream);
+    opacity:0.7;
+    padding:1rem;
+  }
+
+  /* ---------- Footer / stay in touch ---------- */
+  .footer{
+    background:var(--black);
+    color:var(--cream);
+  }
+  .footer h2{
+    font-size:clamp(2.2rem, 6vw, 3rem);
+    margin-bottom:1.5rem;
+    color:var(--cream);
+  }
+  .footer p{margin-bottom:0.9rem; font-size:1.05rem;}
+  .footer a{text-decoration:underline;}
+  .signup{
+    margin-top:2.5rem;
+    max-width:420px;
+  }
+  .signup .req{font-size:0.8rem; opacity:0.6; margin-bottom:0.75rem;}
+  .signup label{display:block; margin-bottom:0.4rem; font-size:0.95rem;}
+  .signup input[type="email"]{
+    width:100%;
+    padding:0.75rem;
+    background:rgba(255,248,237,0.06);
+    border:1px solid rgba(255,248,237,0.3);
+    color:var(--cream);
+    font-family:inherit;
+    font-size:1rem;
+    margin-bottom:1rem;
+  }
+  .signup-row{display:flex; align-items:center; gap:1rem; flex-wrap:wrap;}
+  .signup button{
+    background:var(--cream);
+    color:var(--night);
+    border:none;
+    padding:0.85rem 1.6rem;
+    font-weight:700;
+    font-family:inherit;
+    font-size:0.95rem;
+    cursor:pointer;
+  }
+  .mc-note{font-size:0.75rem; opacity:0.5; max-width:420px; margin-top:0.75rem;}
+
+  .credits{
+    background:var(--black);
+    border-top:1px solid rgba(255,248,237,0.12);
+    text-align:center;
+    padding:2rem 1.5rem;
+    font-size:0.8rem;
+    color:rgba(255,248,237,0.55);
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:760px){
+    .twocol{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .about .headshot-placeholder{max-width:220px; margin:0 auto;}
+    .photo-grid{grid-template-columns:1fr;}
+    .photo-grid .ph-wide, .photo-grid .ph-group{grid-column:1;}
+    .photo-grid .ph-group{grid-row:auto;}
+    .photo-grid .ph-small{grid-column:1; grid-row:auto;}
+  }
+
+  /* ---------- Site nav (shared across pages) ---------- */
+  .sitenav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:var(--night);
+    padding:0.6rem 1.5rem;
+  }
+  .sitenav-inner{
+    max-width:1100px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    flex-wrap:wrap;
+  }
+  .nav-logo{height:40px; width:auto; object-fit:contain; object-position:left center;}
+  .nav-links{display:flex; gap:1.75rem; align-items:center; flex-wrap:wrap;}
+  .nav-links a{
+    color:var(--cream);
+    text-decoration:none;
+    font-size:0.95rem;
+    font-weight:600;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+  }
+  .nav-links a:hover{border-bottom-color:var(--cream);}
+  @media (max-width:480px){
+    .sitenav-inner{justify-content:center; text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ SITE NAV ============ -->
+<nav class="sitenav">
+  <div class="sitenav-inner">
+    <a href="index.html"><img class="nav-logo" src="assets/img/logo-cream-trans.png" alt="Wyrd Voices home"></a>
+    <div class="nav-links">
+      <a href="welcome.html">Welcome Pack</a>
+      <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <img class="hero-logo" src="assets/img/logo-cream-trans.png" alt="Wyrd Voices" width="1563" height="1563">
+  <div class="hero-band">
+    <div class="hero-band-inner">
+      <h1>Sing Strange.</h1>
+      <p>A new kind of community choir in Northampton offering something a little alternative.</p>
+      <p class="wyrd-def">Wyrd: strange, fated, other.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ ETHOS ============ -->
+<section class="section ethos">
+  <div class="section-inner">
+    <p>We sing at the intersection of the otherworldly, the overlooked, and the odd &mdash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
+    <p class="bold-line">No auditions.</p>
+    <p class="bold-line">You don&rsquo;t need to be able to read music.</p>
+    <p>Queer-welcoming. All genders and voice types welcome. 🌈</p>
+  </div>
+</section>
+
+<div class="photos">
+  <div class="photo-grid">
+    <img class="ph-wide" src="assets/img/rehearsal-wide.jpg" alt="Wyrd Voices rehearsing at The Black Diamond, Northampton" width="1800" height="1200" loading="lazy">
+    <img class="ph-group" src="assets/img/rehearsal-group.jpg" alt="Wyrd Voices choir members group photo" width="1800" height="1200" loading="lazy">
+    <div class="ph-small">
+      <img src="assets/img/rehearsal-matt-1.jpg" alt="Matt Winkworth directing Wyrd Voices" width="1400" height="933" loading="lazy">
+      <img src="assets/img/rehearsal-matt-2.jpg" alt="Matt Winkworth at the keyboard directing rehearsal" width="1400" height="933" loading="lazy">
+    </div>
+  </div>
+  <p class="photo-credit">Photo by Helen Franks</p>
+</div>
+
+<!-- ============ INFO / CTA BANDS ============ -->
+<div class="band-info">
+  For more information about access, what to expect and current term dates please
+  <a href="welcome.html">click here</a>!
+</div>
+
+<div class="section band-join">
+  <div class="section-inner" style="text-align:center;">
+    <h2>Join Today.</h2>
+    <p style="margin:0 auto 1.75rem;">Become a member from <strong>£6.50</strong> per session. Student rate available. <strong>Membership for Spring 2027 now available.</strong></p>
+    <a class="btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member</a>
+  </div>
+</div>
+
+<div class="section band-try">
+  <div class="section-inner" style="text-align:center;">
+    <h2>Not sure? Try for free.</h2>
+    <p style="margin:0 auto 1.75rem;">Your first session is on us &mdash; no obligation, no commitment, no auditions. Simply drop us an email to let us know you&rsquo;re coming!</p>
+    <a class="btn" href="mailto:matt@wyrdvoices.co.uk">Email Us</a>
+  </div>
+</div>
+
+<!-- ============ WHAT / WHEN WE SING ============ -->
+<div class="twocol">
+  <div class="col-what">
+    <div>
+      <h2>What We Sing.</h2>
+      <p>Wyrd Voices has no fixed genre &mdash; music choices are loosely led by the following&hellip;</p>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that have wyrd themes &mdash; gothic, magic, esoteric, supernatural.</span></div>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs by historically marginalised composers &mdash; women, LGBTQ+, global majority.</span></div>
+      <div class="feather-line"><span class="emoji">🪶</span><span>Songs that are musically unusual &mdash; odd harmonies, rhythms, structures.</span></div>
+    </div>
+  </div>
+  <div class="col-when">
+    <div>
+      <h2>When We Sing.</h2>
+      <p>We rehearse weekly during term time. Spring 2027 will have eleven sessions, from 5 January to 23 March!</p>
+      <p class="when-detail">Tuesday 19:00&ndash;20:45 (doors open 18:45)</p>
+      <p class="when-detail">The Black Diamond (NN1 2JL)</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ABOUT MATT ============ -->
+<section class="section about">
+  <div class="about-grid">
+    <div>
+      <h2>About Matt.</h2>
+      <p>Wyrd Voices is founded and directed by <strong>Matt Winkworth</strong>, a professional composer and musical director based in Northampton with over fifteen years of experience in theatre and choral work.</p>
+    </div>
+    <img src="assets/img/matt-headshot.jpg" alt="Matt Winkworth" style="width:100%; height:auto; border-radius:2px;" width="1000" height="1333" loading="lazy">
+  </div>
+</section>
+</main>
+
+<!-- ============ STAY IN TOUCH / FOOTER ============ -->
+<footer class="section footer">
+  <div class="section-inner">
+    <h2>Stay in touch.</h2>
+    <p>Any questions? <a href="mailto:matt@wyrdvoices.co.uk">Drop Matt an email.</a></p>
+    <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram</a>.</p>
+
+    <div class="signup">
+<div id="mc_embed_shell">
+      <link href="//cdn-images.mailchimp.com/embedcode/classic-061523.css" rel="stylesheet" type="text/css">
+  <style type="text/css">
+        #mc_embed_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; width: 600px;}
+        /* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
+           We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
+</style>
+<div id="mc_embed_signup">
+    <form action="https://wyrdvoices.us13.list-manage.com/subscribe/post?u=e8b90805b436a728d73538e09&amp;id=2e3de7220c&amp;f_id=001001e9f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank">
+        <div id="mc_embed_signup_scroll"><h2>Subscribe for very occasional Wyrd Voices updates</h2>
+            <div class="indicates-required"><span class="asterisk">*</span> indicates required</div>
+            <div class="mc-field-group"><label for="mce-EMAIL">Email Address <span class="asterisk">*</span></label><input type="email" name="EMAIL" class="required email" id="mce-EMAIL" required="" value=""></div>
+        <div id="mce-responses" class="clear foot">
+            <div class="response" id="mce-error-response" style="display: none;"></div>
+            <div class="response" id="mce-success-response" style="display: none;"></div>
+        </div>
+    <div aria-hidden="true" style="position: absolute; left: -5000px;">
+        <input type="text" name="b_e8b90805b436a728d73538e09_2e3de7220c" tabindex="-1" value="">
+    </div>
+        <div class="optionalParent">
+            <div class="clear foot">
+                <input type="submit" name="subscribe" id="mc-embedded-subscribe" class="button" value="Subscribe">
+            </div>
+        </div>
+    </div>
+</form>
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script type="text/javascript" src="//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script><script type="text/javascript">(function($) {window.fnames = new Array(); window.ftypes = new Array();fnames[0]='EMAIL';ftypes[0]='email';fnames[1]='FNAME';ftypes[1]='text';}(jQuery));var $mcj = jQuery.noConflict(true);</script></div>
+
+      <!-- Wyrd Voices theme overrides for the Mailchimp embed above -->
+      <style>
+        #mc_embed_signup{
+          background:transparent !important;
+          width:100% !important;
+          max-width:420px !important;
+          font-family:'Titillium Web', sans-serif !important;
+          color:var(--cream) !important;
+          padding:0 !important;
+        }
+        #mc_embed_signup h2{
+          font-family:'Titillium Web', sans-serif !important;
+          font-weight:900 !important;
+          font-size:1.4rem !important;
+          color:var(--cream) !important;
+          margin-bottom:1rem !important;
+          line-height:1.2 !important;
+        }
+        #mc_embed_signup .indicates-required{
+          font-size:0.8rem !important;
+          opacity:0.6 !important;
+          color:var(--cream) !important;
+          margin-bottom:0.75rem !important;
+        }
+        #mc_embed_signup .asterisk{color:var(--cream) !important;}
+        #mc_embed_signup .mc-field-group label{
+          display:block !important;
+          margin-bottom:0.4rem !important;
+          font-size:0.95rem !important;
+          color:var(--cream) !important;
+        }
+        #mc_embed_signup input[type="email"]{
+          width:100% !important;
+          padding:0.75rem !important;
+          background:rgba(255,248,237,0.06) !important;
+          border:1px solid rgba(255,248,237,0.3) !important;
+          color:var(--cream) !important;
+          font-family:inherit !important;
+          font-size:1rem !important;
+          margin:0 0 1rem 0 !important;
+          border-radius:0 !important;
+        }
+        #mc_embed_signup input.button{
+          -webkit-appearance:none !important;
+          appearance:none !important;
+          box-sizing:border-box !important;
+          background:var(--cream) !important;
+          color:var(--night) !important;
+          border:none !important;
+          padding:0.85rem 1.6rem !important;
+          font-weight:700 !important;
+          font-family:inherit !important;
+          font-size:0.95rem !important;
+          line-height:normal !important;
+          height:auto !important;
+          cursor:pointer !important;
+          border-radius:0 !important;
+        }
+        #mc_embed_signup .clear.foot{
+          display:flex !important;
+          align-items:center !important;
+          gap:1rem !important;
+          flex-wrap:wrap !important;
+        }
+        #mc_embed_signup #mce-responses{margin-top:0.75rem !important;}
+      </style>
+    </div>
+  </div>
+</footer>
+
+<div class="credits">
+  <p>Photo by Maxim Tolchinskiy on Unsplash &middot; Bird logo by user squarefrog on Pixabay</p>
+  <p>&copy; <span id="year"></span> Wyrd Voices</p>
+</div>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
