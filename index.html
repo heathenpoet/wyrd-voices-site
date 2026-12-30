@@ -518,6 +518,8 @@
     html{scroll-behavior:auto !important;}
     *{transition:none !important; animation:none !important;}
   }
+  /* On phones the menu is full, so Member HQ is in the footer instead */
+  @media (max-width:700px){ .nav-hq{display:none;} }
 </style>
 </head>
 <body>
@@ -530,6 +532,7 @@
     <a class="nav-home" href="index.html">Home</a>
     <div class="nav-links">
       <a href="welcome.html">Welcome Pack</a>
+      <a class="nav-hq" href="/members">Member HQ</a>
       <a href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Become a Member <span class="sr-only">(opens in a new tab)</span></a>
     </div>
   </div>
@@ -646,6 +649,7 @@
   <div class="section-inner">
     <h2>Stay in Touch.</h2>
     <p>Any questions? <a href="mailto:matt@wyrdvoices.co.uk">Drop Matt an email.</a></p>
+    <p>Already a member? <a href="/members">Go to Member HQ.</a></p>
     <p>Find us on <a href="https://www.facebook.com/wyrdvoices" target="_blank" rel="noopener">Facebook <span class="sr-only">(opens in a new tab)</span></a> and <a href="https://www.instagram.com/wyrdvoices" target="_blank" rel="noopener">Instagram <span class="sr-only">(opens in a new tab)</span></a>.</p>
 
       <style>

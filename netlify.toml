@@ -1,0 +1,4 @@
+# Only the files copied into dist are served. The member-hq and netlify folders never are.
+[build]
+  command = "rm -rf dist && mkdir dist && cp -r index.html welcome.html robots.txt sitemap.xml assets dist/"
+  publish = "dist"
