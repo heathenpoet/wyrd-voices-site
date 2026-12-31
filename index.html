@@ -518,6 +518,14 @@
     html{scroll-behavior:auto !important;}
     *{transition:none !important; animation:none !important;}
   }
+  /* Free first session: second hero button, and room for the sticky header when jumping to the section */
+  .hero-btn-try{background:rgba(27,32,38,0.55); color:var(--cream); margin-left:0.75rem;}
+  .hero-btn-try:hover{background:var(--cream); color:var(--night);}
+  #free-session{scroll-margin-top:12rem;}
+  @media (max-width:700px){
+    .hero-btn-try{margin-left:0; margin-top:0.9rem;}
+    #free-session{scroll-margin-top:3rem;}
+  }
 </style>
 </head>
 <body>
@@ -552,6 +560,7 @@
       <p class="hero-tagline">Northampton&rsquo;s alternative community choir.</p>
       <p class="hero-lead">We sing at the intersection of the otherworldly, the overlooked, and the odd &ndash; including new arrangements of songs you won&rsquo;t sing anywhere else.</p>
       <a class="btn hero-btn" href="https://membermojo.co.uk/wyrdvoices" target="_blank" rel="noopener">Join for Spring 2027 <span class="sr-only">(opens in a new tab)</span></a>
+      <a class="btn hero-btn hero-btn-try" href="#free-session">Try a free first session</a>
     </div>
   </div>
 </header>
@@ -613,11 +622,11 @@
   </div>
 </div>
 
-<div class="section band-try">
+<div class="section band-try" id="free-session">
   <div class="section-inner" style="text-align:center;">
     <h2>Not Sure?<br class="sm-br"> Try for Free.</h2>
     <p style="margin:0 auto 1.75rem;">Your first session is on us &ndash; no obligation, no commitment, no auditions. Simply drop us an email to let us know you&rsquo;re coming!</p>
-    <a class="btn" href="mailto:matt@wyrdvoices.co.uk">Email Us</a>
+    <a class="btn" href="mailto:matt@wyrdvoices.co.uk?subject=Free%20first%20session%20at%20Wyrd%20Voices&amp;body=Hi%20Matt%2C%0D%0A%0D%0AI%27d%20like%20to%20come%20along%20for%20a%20free%20first%20session.%0D%0A%0D%0AMy%20name%3A%20%0D%0AWhich%20Tuesday%20I%27d%20like%20to%20come%3A%20%0D%0AAnything%20you%20should%20know%20(access%20needs%2C%20questions)%3A%20%0D%0A%0D%0AThanks%21">Book my free session</a>
   </div>
 </div>
 
@@ -793,7 +802,7 @@
   <p>&copy; <span id="year"></span> Wyrd Voices</p>
 </div>
 
-<script>/* From 20 Dec 2026 the concert banner becomes the free taster message (override with ?date=2026-12-21 to preview) */(function(){var b=document.getElementById('announce');if(!b)return;var m=location.search.match(/[?&]date=(\d{4})-(\d{2})-(\d{2})/);var now=m?new Date(+m[1],+m[2]-1,+m[3]):new Date();if(now>=new Date(2026,11,20)){b.innerHTML='<span><strong class="announce-kicker">Come and sing:</strong> your first session is free. Spring 2027 starts Tuesday 5 January.</span><a href="mailto:matt@wyrdvoices.co.uk">Book your free taster</a>';}})();</script>
+<script>/* From 20 Dec 2026 the concert banner becomes the free taster message (override with ?date=2026-12-21 to preview) */(function(){var b=document.getElementById('announce');if(!b)return;var m=location.search.match(/[?&]date=(\d{4})-(\d{2})-(\d{2})/);var now=m?new Date(+m[1],+m[2]-1,+m[3]):new Date();if(now>=new Date(2026,11,20)){b.innerHTML='<span><strong class="announce-kicker">Come and sing:</strong> your first session is free. Spring 2027 starts Tuesday 5 January.</span><a href="#free-session">Book your free taster</a>';}})();</script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
